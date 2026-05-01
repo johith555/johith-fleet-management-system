@@ -1,0 +1,19 @@
+.DS_Store
+
+# .NET build artifacts
+**/bin/
+**/obj/
+
+# Node/Angular
+**/node_modules/
+**/.angular/
+**/dist/
+
+# Local IDE/editor files
+.vscode/
+.vs/
+
+# Local databases and logs
+**/*.db
+**/*.sqlite
+**/*.log
